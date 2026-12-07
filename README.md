@@ -57,28 +57,4 @@ I'll add a simple password gate.
 3. Drag in `index.html` (the edited one, with your Firebase values in it).
 4. Commit the file.
 
-## 3. Turn on GitHub Pages
-
-1. In your repo, go to **Settings → Pages**.
-2. Under **Build and deployment → Source**, choose **Deploy from a branch**.
-3. Branch: `main`, folder: `/ (root)` → **Save**.
-4. Wait ~1 minute, then refresh — GitHub shows your live URL, something like:
-   `https://yourusername.github.io/wazerelw3y/`
-
-That link is now your working, shared, bilingual blog.
-
-## 4. (Optional) Use your own domain — wazerelw3y.com
-
-1. Buy the domain from any registrar (Namecheap, GoDaddy, etc).
-2. In the repo, **Settings → Pages → Custom domain** → enter `wazerelw3y.com` → Save.
-   GitHub creates a `CNAME` file in your repo automatically.
-3. At your domain registrar, add these DNS records (exact steps vary by registrar):
-   - Four `A` records for `@` pointing to:
-     `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
-   - One `CNAME` record for `www` pointing to `yourusername.github.io`
-4. DNS changes can take up to a few hours to apply. Once they do, check
-   **Settings → Pages** again and enable **Enforce HTTPS**.
-
----
-
 If any step throws an error, copy the exact message back to me and I'll help debug it.
